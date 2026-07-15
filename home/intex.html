@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Florals Banner</title>
+
+<!-- Bootstrap CSS -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Bootstrap Icons -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+<!-- Custom CSS -->
+<link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-light custom-navbar">
+  <div class="container-fluid px-4">
+    <a class="navbar-brand" href="#">PetalsBlooms</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-4">
+        <li class="nav-item">
+          <a class="nav-link active" href="#">Flowers</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Plants</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Occasions</a>
+        </li>
+      </ul>
+
+      <div class="d-flex align-items-center gap-3 nav-icons">
+        <a href="#" class="icon-link"><i class="bi bi-search"></i></a>
+        <a href="#" class="icon-link"><i class="bi bi-heart"></i></a>
+        <a href="#" class="icon-link position-relative">
+          <i class="bi bi-bag"></i>
+          <span class="cart-badge">0</span>
+        </a>
+        <a href="#" class="icon-link"><i class="bi bi-person"></i></a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div class="banner">
+  <div class="banner-content">
+    <span class="eyebrow">FLORALS COLLECTION</span>
+    <h1 class="banner-title">
+      Blossom with<br>
+      <span class="accent">20% Off</span>  Florals
+    </h1>
+    <p class="banner-text">
+      Experience the essence of fresh  blooms delivered directly from the gardens to your doorstep. Guaranteed freshness for 7 days.
+    </p>
+    <div class="d-flex gap-3">
+      <a href="#" id="shopBtn" class="btn btn-shop">Shop The Sale</a>
+      <a href="#" id="lookbookBtn" class="btn btn-lookbook">View Lookbook</a>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Shop by Category ===== -->
+<section class="category-section">
+  <div class="container-fluid px-4">
+    <div class="d-flex justify-content-between align-items-start mb-4 flex-wrap">
+      <div>
+        <h2 class="section-title">Shop by Category</h2>
+        <p class="section-subtitle">Curated collections for every heartfelt moment</p>
+      </div>
+      <a href="#" class="view-all-link">View All &rarr;</a>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="category-card" style="background-image: url('fresh.jpeg');">
+          <div class="category-card-text">
+            <h5>Fresh Flowers</h5>
+            <p>Sourced daily from local growers</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="category-card" style="background-image: url('bouquets.jpeg');">
+          <div class="category-card-text">
+            <h5>Luxury Bouquets</h5>
+            <p>Designer arrangements for big moments</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="category-card" style="background-image: url('wedding.jpeg');">
+          <div class="category-card-text">
+            <h5>Wedding Decor</h5>
+            <p>Make your special day unforgettable</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== New Arrivals ===== -->
+<section class="arrivals-section">
+  <div class="container-fluid px-4 text-center">
+    <h2 class="section-title">New Arrivals</h2>
+    <div class="d-flex justify-content-center gap-2 mb-4">
+      <span class="badge-pill badge-green">Freshly Picked</span>
+      <span class="badge-pill badge-gray">Summer 2024</span>
+    </div>
+
+    <div class="row g-4 text-start">
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="tulips.jpeg" alt="Midnight Velvet Tulips" class="product-img">
+            <span class="tag tag-green">Freshness Guaranteed</span>
+            <button class="wishlist-btn"><i class="bi bi-heart"></i></button>
+          </div>
+          <div class="product-info">
+            <h6>Midnight Velvet Tulips</h6>
+            <div class="rating"><i class="bi bi-star-fill"></i> 4.9 (124)</div>
+            <div class="d-flex justify-content-between align-items-center mt-2">
+              <span class="price">₹1499</span>
+              <button class="cart-btn"><i class="bi bi-cart"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="sunflower.jpeg" alt="Sun-Kissed Radiant Bouquet" class="product-img">
+            <button class="wishlist-btn"><i class="bi bi-heart"></i></button>
+          </div>
+          <div class="product-info">
+            <h6>Sun-Kissed Radiant Bouquet</h6>
+            <div class="rating"><i class="bi bi-star-fill"></i> 4.8 (89)</div>
+            <div class="d-flex justify-content-between align-items-center mt-2">
+              <span class="price">₹1199</span>
+              <button class="cart-btn"><i class="bi bi-cart"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="orchids.jpeg" alt="Arctic White Orchids" class="product-img">
+            <span class="tag tag-dark">Best Seller</span>
+          </div>
+          <div class="product-info">
+            <h6>Arctic White Orchids</h6>
+            <div class="rating"><i class="bi bi-star-fill"></i> 5.0 (210)</div>
+            <div class="d-flex justify-content-between align-items-center mt-2">
+              <span class="price">₹1999</span>
+              <button class="cart-btn"><i class="bi bi-cart"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="penoy.jpeg" alt="Pastel Blush Peony Mix" class="product-img">
+            <span class="tag tag-red">-15%</span>
+          </div>
+          <div class="product-info">
+            <h6>Pastel Blush Peony Mix</h6>
+            <div class="rating"><i class="bi bi-star-fill"></i> 4.7 (56)</div>
+            <div class="d-flex justify-content-between align-items-center mt-2">
+              <span class="price">₹1,599 <span class="old-price">₹1,839</span></span>
+              <button class="cart-btn"><i class="bi bi-cart"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+
+<!-- Custom JS -->
+<script src="script.js"></script>
+</body>
+</html>
